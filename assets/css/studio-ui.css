@@ -1,0 +1,466 @@
+/* ==========================================================================
+   SSF AI Draft Studio - Bento & Glass-Accented Studio UI
+
+   Table of Contents:
+   1. Theme Tokens & Shell Container
+   2. Top Header Bar
+   3. Workspace Bento Grid & Cards
+   4. Form Inputs, Pills & Presets
+   5. Buttons
+   6. Output Canvas & SEO Box
+   7. Status Notices & History List
+   8. Responsive Breakpoints
+   ========================================================================== */
+
+/* 1. Theme Tokens & Shell Container */
+.ssf-ads-studio-shell {
+	--ssf-ads-accent: #6366f1;
+	--ssf-ads-accent-soft: color-mix(in srgb, var(--ssf-ads-accent) 12%, transparent);
+	--ssf-ads-bg: #f8fafc;
+	--ssf-ads-surface: rgba(255, 255, 255, 0.94);
+	--ssf-ads-surface-muted: #f1f5f9;
+	--ssf-ads-text: #0f172a;
+	--ssf-ads-text-muted: #475569;
+	--ssf-ads-border: #e2e8f0;
+	--ssf-ads-radius: 16px;
+	--ssf-ads-shadow: 0 12px 32px -12px rgba(15, 23, 42, 0.08);
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+	color: var(--ssf-ads-text);
+	background: radial-gradient(circle at top right, var(--ssf-ads-accent-soft), transparent 45%), var(--ssf-ads-bg);
+	border: 1px solid var(--ssf-ads-border);
+	border-radius: 20px;
+	padding: 24px;
+	margin: 16px 0;
+	box-sizing: border-box;
+}
+
+.ssf-ads-studio-shell.ssf-ads-theme--dark {
+	--ssf-ads-bg: #0b1020;
+	--ssf-ads-surface: rgba(17, 24, 39, 0.94);
+	--ssf-ads-surface-muted: #1e293b;
+	--ssf-ads-text: #f8fafc;
+	--ssf-ads-text-muted: #94a3b8;
+	--ssf-ads-border: rgba(148, 163, 184, 0.22);
+	--ssf-ads-shadow: 0 16px 36px -14px rgba(0, 0, 0, 0.55);
+}
+
+.ssf-ads-studio-shell *,
+.ssf-ads-studio-shell *::before,
+.ssf-ads-studio-shell *::after {
+	box-sizing: border-box;
+}
+
+/* End 1. Theme Tokens & Shell Container */
+
+/* 2. Top Header Bar */
+.ssf-ads-topbar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	margin-bottom: 22px;
+}
+
+.ssf-ads-topbar--compact {
+	margin-bottom: 16px;
+}
+
+.ssf-ads-brand h1,
+.ssf-ads-brand h3 {
+	margin: 6px 0 4px;
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	color: var(--ssf-ads-text);
+}
+
+.ssf-ads-brand p {
+	margin: 0;
+	color: var(--ssf-ads-text-muted);
+	font-size: 14px;
+}
+
+.ssf-ads-badge {
+	display: inline-block;
+	padding: 4px 10px;
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	border-radius: 999px;
+	background: var(--ssf-ads-accent-soft);
+	color: var(--ssf-ads-accent);
+}
+
+.ssf-ads-topbar-actions,
+.ssf-ads-canvas-tools,
+.ssf-ads-actions-row {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	flex-wrap: wrap;
+}
+
+/* End 2. Top Header Bar */
+
+/* 3. Workspace Bento Grid & Cards */
+.ssf-ads-grid {
+	display: grid;
+	grid-template-columns: minmax(320px, 1.05fr) minmax(340px, 1.25fr);
+	gap: 20px;
+	align-items: start;
+}
+
+.ssf-ads-card {
+	background: var(--ssf-ads-surface);
+	backdrop-filter: blur(12px);
+	border: 1px solid var(--ssf-ads-border);
+	border-radius: var(--ssf-ads-radius);
+	padding: 20px;
+	box-shadow: var(--ssf-ads-shadow);
+}
+
+.ssf-ads-settings-form {
+	max-width: 780px;
+}
+
+/* End 3. Workspace Bento Grid & Cards */
+
+/* 4. Form Inputs, Pills & Presets */
+.ssf-ads-field {
+	margin-bottom: 16px;
+}
+
+.ssf-ads-field--tight {
+	margin-bottom: 10px;
+}
+
+.ssf-ads-row-2 {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 14px;
+}
+
+.ssf-ads-label {
+	display: block;
+	font-size: 12px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: var(--ssf-ads-text-muted);
+	margin-bottom: 8px;
+}
+
+.ssf-ads-pills,
+.ssf-ads-presets {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.ssf-ads-pill {
+	border: 1px solid var(--ssf-ads-border);
+	background: var(--ssf-ads-surface-muted);
+	color: var(--ssf-ads-text);
+	border-radius: 999px;
+	padding: 7px 14px;
+	font-size: 13px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: all 0.18s ease;
+}
+
+.ssf-ads-pill:hover {
+	border-color: var(--ssf-ads-accent);
+}
+
+.ssf-ads-pill.is-active {
+	background: var(--ssf-ads-accent);
+	border-color: var(--ssf-ads-accent);
+	color: #ffffff;
+}
+
+.ssf-ads-preset-chip {
+	border: 1px dashed var(--ssf-ads-border);
+	background: transparent;
+	color: var(--ssf-ads-text-muted);
+	border-radius: 8px;
+	padding: 5px 10px;
+	font-size: 12px;
+	font-weight: 500;
+	cursor: pointer;
+	transition: all 0.15s ease;
+}
+
+.ssf-ads-preset-chip:hover {
+	border-color: var(--ssf-ads-accent);
+	color: var(--ssf-ads-accent);
+	background: var(--ssf-ads-accent-soft);
+}
+
+.ssf-ads-input,
+.ssf-ads-textarea,
+.ssf-ads-select {
+	width: 100%;
+	border: 1px solid var(--ssf-ads-border);
+	background: var(--ssf-ads-surface-muted);
+	color: var(--ssf-ads-text);
+	border-radius: 12px;
+	padding: 10px 12px;
+	font-size: 14px;
+	transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.ssf-ads-select--compact {
+	width: auto;
+	padding: 7px 12px;
+	font-size: 13px;
+	border-radius: 10px;
+}
+
+.ssf-ads-input:focus,
+.ssf-ads-textarea:focus,
+.ssf-ads-select:focus {
+	outline: none;
+	border-color: var(--ssf-ads-accent);
+	box-shadow: 0 0 0 3px var(--ssf-ads-accent-soft);
+}
+
+.ssf-ads-color {
+	height: 40px;
+	width: 72px;
+	padding: 2px;
+	border-radius: 10px;
+	border: 1px solid var(--ssf-ads-border);
+	background: transparent;
+	cursor: pointer;
+}
+
+.ssf-ads-checkbox-inline {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-size: 13px;
+	color: var(--ssf-ads-text);
+	margin-top: 8px;
+	cursor: pointer;
+}
+
+/* End 4. Form Inputs, Pills & Presets */
+
+/* 5. Buttons */
+.ssf-ads-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	border-radius: 12px;
+	padding: 10px 16px;
+	font-size: 14px;
+	font-weight: 600;
+	text-decoration: none;
+	cursor: pointer;
+	border: 1px solid transparent;
+	transition: transform 0.15s ease, opacity 0.15s ease, background-color 0.15s ease;
+}
+
+.ssf-ads-btn:active {
+	transform: scale(0.98);
+}
+
+.ssf-ads-btn:disabled {
+	opacity: 0.6;
+	cursor: not-allowed;
+}
+
+.ssf-ads-btn--primary {
+	background: var(--ssf-ads-accent);
+	color: #ffffff;
+}
+
+.ssf-ads-btn--primary:hover {
+	opacity: 0.92;
+	color: #ffffff;
+}
+
+.ssf-ads-btn--secondary {
+	background: var(--ssf-ads-surface-muted);
+	color: var(--ssf-ads-text);
+	border-color: var(--ssf-ads-border);
+}
+
+.ssf-ads-btn--ghost {
+	background: transparent;
+	color: var(--ssf-ads-text-muted);
+	border-color: var(--ssf-ads-border);
+	padding: 7px 12px;
+	font-size: 13px;
+}
+
+.ssf-ads-btn--ghost:hover {
+	color: var(--ssf-ads-text);
+	border-color: var(--ssf-ads-accent);
+}
+
+/* End 5. Buttons */
+
+/* 6. Output Canvas & SEO Box */
+.ssf-ads-canvas-header {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding-bottom: 14px;
+	margin-bottom: 16px;
+	border-bottom: 1px solid var(--ssf-ads-border);
+}
+
+.ssf-ads-canvas-header h2 {
+	margin: 0 0 6px;
+	font-size: 17px;
+	color: var(--ssf-ads-text);
+}
+
+.ssf-ads-meta-pill {
+	display: inline-block;
+	font-size: 12px;
+	font-weight: 600;
+	padding: 3px 10px;
+	border-radius: 999px;
+	background: var(--ssf-ads-surface-muted);
+	color: var(--ssf-ads-text-muted);
+	margin-right: 4px;
+}
+
+.ssf-ads-seo-box {
+	background: var(--ssf-ads-surface-muted);
+	border: 1px solid var(--ssf-ads-border);
+	border-radius: 12px;
+	padding: 12px 14px;
+	margin-bottom: 16px;
+}
+
+.ssf-ads-seo-box .ssf-ads-input,
+.ssf-ads-seo-box .ssf-ads-textarea {
+	background: var(--ssf-ads-surface);
+}
+
+.ssf-ads-canvas-body {
+	min-height: 240px;
+	line-height: 1.65;
+	font-size: 15px;
+	color: var(--ssf-ads-text);
+	padding: 12px;
+	border-radius: 12px;
+	border: 1px solid transparent;
+	transition: border-color 0.18s ease;
+}
+
+.ssf-ads-canvas-body:focus {
+	outline: none;
+	border-color: var(--ssf-ads-accent);
+}
+
+.ssf-ads-empty-state {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 220px;
+	text-align: center;
+	color: var(--ssf-ads-text-muted);
+	border: 1px dashed var(--ssf-ads-border);
+	border-radius: 12px;
+	padding: 20px;
+}
+
+/* End 6. Output Canvas & SEO Box */
+
+/* 7. Status Notices & History List */
+.ssf-ads-status-msg {
+	margin-top: 10px;
+	font-size: 13px;
+	font-weight: 500;
+	color: var(--ssf-ads-accent);
+}
+
+.ssf-ads-status-msg.is-error {
+	color: #dc2626;
+}
+
+.ssf-ads-draft-notice {
+	margin-top: 14px;
+	font-size: 13px;
+	font-weight: 600;
+	color: #059669;
+}
+
+.ssf-ads-draft-notice.is-error {
+	color: #dc2626;
+}
+
+.ssf-ads-draft-notice a {
+	color: var(--ssf-ads-accent);
+	text-decoration: underline;
+	margin-left: 6px;
+}
+
+.ssf-ads-history {
+	margin-top: 22px;
+	padding-top: 16px;
+	border-top: 1px solid var(--ssf-ads-border);
+}
+
+.ssf-ads-history h3 {
+	margin: 0 0 10px;
+	font-size: 13px;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: var(--ssf-ads-text-muted);
+}
+
+.ssf-ads-history-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.ssf-ads-history-item {
+	display: flex;
+	justify-content: space-between;
+	gap: 10px;
+	padding: 9px 10px;
+	border-radius: 8px;
+	border-bottom: 1px solid var(--ssf-ads-border);
+	font-size: 13px;
+	cursor: pointer;
+	transition: background-color 0.15s ease;
+}
+
+.ssf-ads-history-item:hover,
+.ssf-ads-history-item:focus {
+	background: var(--ssf-ads-accent-soft);
+	outline: none;
+}
+
+.ssf-ads-history-meta {
+	color: var(--ssf-ads-text-muted);
+	white-space: nowrap;
+}
+
+/* End 7. Status Notices & History List */
+
+/* 8. Responsive Breakpoints */
+@media (max-width: 900px) {
+	.ssf-ads-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media (max-width: 600px) {
+	.ssf-ads-row-2 {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* End 8. Responsive Breakpoints */

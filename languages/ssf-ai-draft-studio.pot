@@ -1,0 +1,524 @@
+# Copyright (C) 2026 SmartSoftFirm
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SSF AI Draft Studio 1.2.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ssf-ai-draft-studio\n"
+"POT-Creation-Date: 2026-12-02T14:30:00+06:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language-Team: SmartSoftFirm\n"
+"X-Domain: ssf-ai-draft-studio\n"
+
+#: templates/admin-settings.php:28
+msgid "Configuration"
+msgstr ""
+
+#: templates/admin-settings.php:29
+msgid "SSF AI Draft Studio Settings"
+msgstr ""
+
+#: templates/admin-settings.php:30
+msgid "Connect OpenAI or Google Gemini, tune model parameters, and manage frontend shortcode options."
+msgstr ""
+
+#: templates/admin-settings.php:34
+msgid "Back to Studio"
+msgstr ""
+
+#: templates/admin-settings.php:43
+msgid "AI Provider"
+msgstr ""
+
+#: templates/admin-settings.php:45
+msgid "Studio Preview Mode (No API Key Required)"
+msgstr ""
+
+#: templates/admin-settings.php:46
+msgid "OpenAI (Chat Completions API)"
+msgstr ""
+
+#: templates/admin-settings.php:47
+msgid "Google Gemini (Generative Language API)"
+msgstr ""
+
+#: templates/admin-settings.php:52
+msgid "API Key (OpenAI or Google Gemini)"
+msgstr ""
+
+#: templates/admin-settings.php:53
+msgid "Saved (leave blank to keep existing key)"
+msgstr ""
+
+#: templates/admin-settings.php:53
+msgid "Paste OpenAI or Gemini API key..."
+msgstr ""
+
+#: templates/admin-settings.php:57
+msgid "Remove saved API key"
+msgstr ""
+
+#: templates/admin-settings.php:64
+msgid "OpenAI Model"
+msgstr ""
+
+#: templates/admin-settings.php:68
+msgid "Google Gemini Model"
+msgstr ""
+
+#: templates/admin-settings.php:74
+msgid "OpenAI Endpoint URL"
+msgstr ""
+
+#: templates/admin-settings.php:80
+msgid "Default Tone"
+msgstr ""
+
+#: templates/admin-settings.php:84
+msgid "Default Language"
+msgstr ""
+
+#: templates/admin-settings.php:91
+msgid "Max Output Tokens (300 - 16384)"
+msgstr ""
+
+#: templates/admin-settings.php:95
+msgid "Creativity / Temperature (0.0 - 1.5)"
+msgstr ""
+
+#: templates/admin-settings.php:101
+msgid "Brand Accent Color"
+msgstr ""
+
+#: templates/admin-settings.php:108
+msgid "Enable [ssf_ai_draft_studio] frontend shortcode"
+msgstr ""
+
+#: templates/admin-settings.php:112
+msgid "Require logged-in users on frontend shortcode"
+msgstr ""
+
+#: templates/admin-settings.php:116
+msgid "Keep settings and generation history when uninstalling the plugin"
+msgstr ""
+
+#: templates/admin-settings.php:117
+msgid "Save Settings"
+msgstr ""
+
+#: templates/admin-settings.php:119
+msgid "Test Saved Connection"
+msgstr ""
+
+#: templates/admin-studio.php:14
+msgid "Studio Preview Mode"
+msgstr ""
+
+#: templates/admin-studio.php:15
+msgid "OpenAI Live API"
+msgstr ""
+
+#: templates/admin-studio.php:16
+msgid "Google Gemini Live API"
+msgstr ""
+
+#: templates/admin-studio.php:25
+msgid "AI Content Studio"
+msgstr ""
+
+#: templates/admin-studio.php:26
+msgid "Generate SEO-ready articles, outlines, product copy, and social packs, refine inline, and save directly to WordPress."
+msgstr ""
+
+#: templates/admin-studio.php:30
+msgid "Toggle Dark Mode"
+msgstr ""
+
+#: templates/admin-studio.php:33 includes/Admin/SettingsPage.php:59 includes/Admin/SettingsPage.php:60
+msgid "API & UI Settings"
+msgstr ""
+
+#: templates/admin-studio.php:39
+msgid "Prompt Controls"
+msgstr ""
+
+#: templates/admin-studio.php:42 templates/admin-studio.php:43
+msgid "Content Mode"
+msgstr ""
+
+#: templates/admin-studio.php:44
+msgid "Blog Article"
+msgstr ""
+
+#: templates/admin-studio.php:45 templates/frontend-studio.php:31
+msgid "Outline"
+msgstr ""
+
+#: templates/admin-studio.php:46
+msgid "Product Copy"
+msgstr ""
+
+#: templates/admin-studio.php:47
+msgid "Social Pack"
+msgstr ""
+
+#: templates/admin-studio.php:53
+msgid "Quick Prompt Presets"
+msgstr ""
+
+#: templates/admin-studio.php:55
+msgid "Complete step-by-step guide to improving Core Web Vitals on modern WordPress sites"
+msgstr ""
+
+#: templates/admin-studio.php:56
+msgid "How-To SEO Guide"
+msgstr ""
+
+#: templates/admin-studio.php:58
+msgid "Honest comparison of managed cloud hosting vs VPS for growing WooCommerce stores"
+msgstr ""
+
+#: templates/admin-studio.php:59
+msgid "Comparison Post"
+msgstr ""
+
+#: templates/admin-studio.php:61
+msgid "Minimalist ergonomic desk lamp with wireless charging base and warm-to-cool dimming"
+msgstr ""
+
+#: templates/admin-studio.php:62
+msgid "WooCommerce Product"
+msgstr ""
+
+#: templates/admin-studio.php:64
+msgid "Announcing our 2026 product update with faster performance and dark mode"
+msgstr ""
+
+#: templates/admin-studio.php:65
+msgid "Launch Social Pack"
+msgstr ""
+
+#: templates/admin-studio.php:71
+msgid "Topic or Prompt Brief"
+msgstr ""
+
+#: templates/admin-studio.php:72
+msgid "e.g., How small agencies launch high-converting WordPress landing pages in 2026"
+msgstr ""
+
+#: templates/admin-studio.php:77 templates/frontend-studio.php:45
+msgid "Tone"
+msgstr ""
+
+#: templates/admin-studio.php:92 templates/frontend-studio.php:54
+msgid "Length"
+msgstr ""
+
+#: templates/admin-studio.php:94 templates/frontend-studio.php:56
+msgid "Short"
+msgstr ""
+
+#: templates/admin-studio.php:95 templates/frontend-studio.php:57
+msgid "Medium"
+msgstr ""
+
+#: templates/admin-studio.php:96 templates/frontend-studio.php:58
+msgid "Long"
+msgstr ""
+
+#: templates/admin-studio.php:102
+msgid "Language"
+msgstr ""
+
+#: templates/admin-studio.php:108
+msgid "Generate Draft"
+msgstr ""
+
+#: templates/admin-studio.php:117
+msgid "Recent Generations (Click to Restore)"
+msgstr ""
+
+#: templates/admin-studio.php:137
+msgid "Generated Output Canvas"
+msgstr ""
+
+#: templates/admin-studio.php:140
+msgid "Live Editable Output Canvas"
+msgstr ""
+
+#: templates/admin-studio.php:141 templates/frontend-studio.php:75
+msgid "0 words"
+msgstr ""
+
+#: templates/admin-studio.php:142
+msgid "Click text below to edit directly"
+msgstr ""
+
+#: templates/admin-studio.php:145
+msgid "Target Post Type"
+msgstr ""
+
+#: templates/admin-studio.php:146
+msgid "Post"
+msgstr ""
+
+#: templates/admin-studio.php:147
+msgid "Page"
+msgstr ""
+
+#: templates/admin-studio.php:149 templates/frontend-studio.php:32
+msgid "Product"
+msgstr ""
+
+#: templates/admin-studio.php:153
+msgid "Save Draft"
+msgstr ""
+
+#: templates/admin-studio.php:156
+msgid "Copy HTML"
+msgstr ""
+
+#: templates/admin-studio.php:159 templates/frontend-studio.php:78
+msgid "Clear"
+msgstr ""
+
+#: templates/admin-studio.php:166
+msgid "Post / SEO Title"
+msgstr ""
+
+#: templates/admin-studio.php:167
+msgid "Generated headline appears here (editable before saving)..."
+msgstr ""
+
+#: templates/admin-studio.php:170
+msgid "SEO Meta Description & Excerpt"
+msgstr ""
+
+#: templates/admin-studio.php:171
+msgid "Generated SEO summary saved to Excerpt, Yoast SEO, and Rank Math..."
+msgstr ""
+
+#: templates/admin-studio.php:177 includes/Admin/SettingsPage.php:201
+msgid "Enter a topic on the left or choose a preset, then click Generate Draft."
+msgstr ""
+
+#: templates/frontend-studio.php:17
+msgid "AI Studio"
+msgstr ""
+
+#: templates/frontend-studio.php:18
+msgid "Instant Content Studio"
+msgstr ""
+
+#: templates/frontend-studio.php:21
+msgid "Theme"
+msgstr ""
+
+#: templates/frontend-studio.php:28
+msgid "Format"
+msgstr ""
+
+#: templates/frontend-studio.php:30
+msgid "Article"
+msgstr ""
+
+#: templates/frontend-studio.php:33
+msgid "Social"
+msgstr ""
+
+#: templates/frontend-studio.php:39
+msgid "What should we write?"
+msgstr ""
+
+#: templates/frontend-studio.php:40
+msgid "Describe your topic, audience, or offer..."
+msgstr ""
+
+#: templates/frontend-studio.php:47
+msgid "Professional"
+msgstr ""
+
+#: templates/frontend-studio.php:48
+msgid "Friendly"
+msgstr ""
+
+#: templates/frontend-studio.php:49
+msgid "Bold & Direct"
+msgstr ""
+
+#: templates/frontend-studio.php:50
+msgid "Persuasive"
+msgstr ""
+
+#: templates/frontend-studio.php:67
+msgid "Generate"
+msgstr ""
+
+#: templates/frontend-studio.php:77
+msgid "Copy"
+msgstr ""
+
+#: templates/frontend-studio.php:83 includes/Frontend/Shortcode.php:92
+msgid "Your generated draft will appear here."
+msgstr ""
+
+#: includes/Frontend/Shortcode.php:43
+msgid "Please log in to access the AI Studio."
+msgstr ""
+
+#: includes/Frontend/Shortcode.php:89
+msgid "Crafting your draft..."
+msgstr ""
+
+#: includes/Frontend/Shortcode.php:90
+msgid "Output reached the maximum token limit."
+msgstr ""
+
+#: includes/Frontend/Shortcode.php:91
+msgid "Copied to clipboard!"
+msgstr ""
+
+#: includes/Frontend/Shortcode.php:93
+msgid "Could not generate content. Please check your prompt."
+msgstr ""
+
+#: includes/Frontend/Shortcode.php:114
+msgid "Frontend generator is currently disabled."
+msgstr ""
+
+#: includes/Frontend/Shortcode.php:121
+msgid "Authentication required."
+msgstr ""
+
+#: includes/Frontend/Shortcode.php:131
+msgid "Rate limit reached. Please wait a moment and try again."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:39 includes/Admin/SettingsPage.php:40
+msgid "SSF AI Draft Studio"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:50 includes/Admin/SettingsPage.php:51
+msgid "Studio Workspace"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:194
+msgid "Crafting your SEO-ready draft..."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:195
+msgid "Draft reached the Max Output Tokens limit. Increase Max Output Tokens in API & UI Settings for longer articles."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:196
+msgid "Saving WordPress draft..."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:197
+msgid "Draft saved:"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:198
+msgid "Edit Draft"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:199
+msgid "Generate or enter content before saving a draft."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:200
+msgid "HTML copied to clipboard!"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:202
+msgid "Restored draft from Recent Generations."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:203
+msgid "Testing API connection..."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:204
+msgid "Could not complete request. Please check your inputs."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:220
+msgid "You do not have permission to generate content."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:272
+msgid "Permission denied."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:301
+msgid "There is no generated content to save as a draft."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:320
+msgid "You do not have permission to create drafts for this post type."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:329
+msgid "AI Studio Draft"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:347
+msgid "Failed to insert WordPress draft."
+msgstr ""
+
+#: includes/AI/AiClient.php:34
+msgid "Please enter a topic or prompt before generating content."
+msgstr ""
+
+#: includes/AI/AiClient.php:65
+msgid "Studio Preview Mode is active. Switch to OpenAI or Gemini and save an API key to test live API connectivity."
+msgstr ""
+
+#: includes/AI/AiClient.php:72
+msgid "Please enter and save an API key before testing the connection."
+msgstr ""
+
+#: includes/AI/AiClient.php:95
+msgid "Connected successfully to %1$s (%2$s)."
+msgstr ""
+
+#: includes/AI/AiClient.php:183
+msgid "The AI provider returned an empty response."
+msgstr ""
+
+#: includes/AI/AiClient.php:254
+msgid "Please configure a valid OpenAI API endpoint URL in SSF AI Draft Studio settings."
+msgstr ""
+
+#: includes/AI/AiClient.php:296
+msgid "OpenAI request failed: %s"
+msgstr ""
+
+#: includes/AI/AiClient.php:307
+msgid "Unexpected OpenAI response status."
+msgstr ""
+
+#: includes/AI/AiClient.php:312
+msgid "OpenAI returned HTTP %1$d: %2$s"
+msgstr ""
+
+#: includes/AI/AiClient.php:404
+msgid "Gemini request failed: %s"
+msgstr ""
+
+#: includes/AI/AiClient.php:415
+msgid "Unexpected Gemini response status."
+msgstr ""
+
+#: includes/AI/AiClient.php:420
+msgid "Gemini returned HTTP %1$d: %2$s"
+msgstr ""
+
+#: includes/Core/Plugin.php:55
+msgid "Open Studio"
+msgstr ""
+
+#: includes/Core/Plugin.php:56
+msgid "Settings"
+msgstr ""
